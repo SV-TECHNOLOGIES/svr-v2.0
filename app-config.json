@@ -236,6 +236,45 @@
         ],
         "featured": true,
         "link": "https://neeom.vercel.app"
+      },
+      {
+        "id": "soma",
+        "title": "House of SOMA — Silver Jewellery E-Commerce",
+        "category": "Websites",
+        "client": "House of SOMA",
+        "description": "E-commerce storefront for a handcrafted 925 BIS hallmarked designer sterling silver jewellery brand, featuring live silver market-rate pricing, ready-to-ship collections, a custom bespoke order studio with artisan ticket chat, and insured nationwide shipping.",
+        "scale": "",
+        "timeline": "Ongoing",
+        "impact": "",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "AWS S3",
+          "E-Commerce",
+          "Custom Orders"
+        ],
+        "featured": false,
+        "link": "https://soma.svrtechgroups.com/"
+      },
+      {
+        "id": "greetmoment",
+        "title": "GreetMoment — Digital Surprises & Invitations",
+        "category": "Websites",
+        "client": "SVR Tech Groups (In-House Product)",
+        "description": "Our own in-house product for creating animated 3D digital surprises and interactive invitations for birthdays, weddings, anniversaries, and cultural ceremonies, with live customization, music, RSVPs, and single-link WhatsApp sharing with optional countdown or password locks.",
+        "scale": "",
+        "timeline": "Ongoing",
+        "impact": "",
+        "tags": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Interactive 3D",
+          "In-House Product"
+        ],
+        "featured": false,
+        "link": "https://greetmoment.svrtechgroups.com/"
       }
     ]
   },
@@ -301,8 +340,8 @@
       },
 
 {
-  "name": "Venkatesh Lingampally",
-  "displayName": "Venkatesh Lingampally",
+  "name": "Venkatesh",
+  "displayName": "Venkatesh",
   "role": "Co-Founder & Chief Technology Officer (CTO)",
   "department": "Technology & Engineering Department",
   "bio": "Co-Founder and Chief Technology Officer responsible for guiding technology strategy, overseeing engineering initiatives, and supporting the development of reliable, scalable digital solutions. Focused on aligning technical decisions with business goals, encouraging innovation, and building a strong foundation for long-term growth.",
