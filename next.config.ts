@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: { formats: ["image/avif", "image/webp"] },
+  experimental: { agentUpgrade: "security" },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
